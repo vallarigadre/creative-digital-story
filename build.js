@@ -281,6 +281,10 @@ nav.sections{justify-content:center}
 .news{text-align:center}
 .news form{justify-content:center}
 .product{text-align:center}
+.product--img{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:22px 28px}
+.product__img{flex:0 0 auto;display:block;line-height:0;width:240px;max-width:100%}
+.product__img img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:8px;box-shadow:0 6px 18px rgba(80,50,30,.18)}
+.product__txt{flex:1 1 260px;min-width:0}
 .related > h2{text-align:center}
 @media (prefers-reduced-motion:no-preference){a,.btn,.news button{transition:color .15s,background-color .15s}}
 /* full-bleed photo hero (like House & Habit) */
@@ -435,12 +439,19 @@ ${ON_CF ? `<form name="saturday-build" method="POST" action="/api/subscribe" dat
 function productBox(p) {
   if (!p.product) return '';
   const pr = p.product;
-  return `<aside class="product" aria-label="Related guide">
+  const known = products.find(x => x.name === pr.name) || {};
+  const img = pr.image || known.image;
+  const href = esc(pr.url || cfg.shopUrl);
+  const art = imgExists(img)
+    ? `<a class="product__img" href="${href}" target="_blank" rel="noopener"><img src="${relImg(img)}" alt="${esc(pr.name)} cover" loading="lazy" width="240" height="240"></a>`
+    : '';
+  return `<aside class="product${art ? ' product--img' : ''}" aria-label="Related guide">
+${art}<div class="product__txt">
 <span class="label">Go further</span>
 <h3>${esc(pr.name)}</h3>
 <p>${esc(pr.blurb)}</p>
-<a class="btn" href="${esc(pr.url || cfg.shopUrl)}" target="_blank" rel="noopener">${esc(pr.cta || 'See the guide')}</a>
-</aside>`;
+<a class="btn" href="${href}" target="_blank" rel="noopener">${esc(pr.cta || 'See the guide')}</a>
+</div></aside>`;
 }
 
 const TONES = ['blush', 'cocoa', 'sand', 'rose'];

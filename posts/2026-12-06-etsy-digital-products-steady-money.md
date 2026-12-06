@@ -2,7 +2,6 @@
 title: "How to Make Steady Money Selling Digital Products on Etsy (Not Just One Lucky Sale)"
 subtitle: "One listing gets you a sale. A shelf of listings, built around one buyer, is what brings money in month after month. Here's how to build it."
 date: 2026-12-06
-draft: true
 slug: etsy-digital-products-steady-money
 category: Playbooks
 description: "How to sell digital products on Etsy for steady money in 2026: pick one buyer, build a shelf of listings, follow the new AI rules and plan for months."

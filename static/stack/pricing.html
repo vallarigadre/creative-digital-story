@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing · Creative Digital Stack</title>
+<meta name="claude:search" content="Pricing page for Creative Digital Stack, a Pinterest Pin creation and scheduling tool. Compares Starter, Growth and Pro monthly plans by Pins per month, accounts and features, with billing questions. A clean SaaS pricing table.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.ph{background:var(--sage);padding:52px 0 40px;text-align:center}
+.ph p{color:var(--mute);font-size:18px;margin:0}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:-10px;padding-top:34px}
+.plan{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--card);display:flex;flex-direction:column}
+.plan.pop{border:2px solid var(--terra)}
+.plan .tag{font-size:13px;font-weight:600;color:var(--terra-d);min-height:20px}
+.plan .amt{font:600 44px Fraunces,serif;margin:6px 0 2px}.plan .amt small{font:400 15px Inter;color:var(--mute)}
+.plan .yr{font-size:14px;color:var(--mute);margin-bottom:14px}
+.plan ul{padding-left:18px;margin:0 0 20px;flex:1}.plan li{margin-bottom:6px}
+.cmp{margin-top:56px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600}td:not(:first-child),th:not(:first-child){text-align:center}
+.bill{margin-top:50px;max-width:820px}
+.bill h3{margin-top:1.4em}.bill p{color:var(--mute)}
+@media(max-width:820px){.plans{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:10px 6px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><i>S</i><span>Creative Digital Stack<small>By Creative Digital Story</small></span></a>
+<nav><a href="index.html#how">How it works</a><a href="pricing.html">Pricing</a><a href="index.html#faq">FAQ</a></nav>
+</div></header>
+
+<section class="ph"><div class="wrap">
+<h1>Pricing</h1>
+<p>Start with 10 free Pins. Pick a plan when you're ready. Cancel anytime.</p>
+</div></section>
+
+<div class="wrap">
+<div class="plans" id="plans"></div>
+
+<section class="cmp">
+<h2>Compare plans</h2>
+<table>
+<thead><tr><th>Feature</th><th>Starter</th><th>Growth</th><th>Pro</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</section>
+
+<section class="bill">
+<h2>Billing questions</h2>
+<h3>What counts as a Pin?</h3><p>Each Pin the tool creates, including a regenerated image, uses one Pin from your monthly allowance.</p>
+<h3>Do unused Pins roll over?</h3><p>No. Your allowance resets at the start of each billing month.</p>
+<h3>Can I change plans?</h3><p>Yes. Upgrades apply straight away. Downgrades apply from your next billing date.</p>
+<h3>Who handles payments?</h3><p>Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders and handles billing, sales tax and receipts.</p>
+<h3>Can I get a refund?</h3><p>See our <a href="refund.html">refund policy</a>.</p>
+</section>
+</div>
+
+<footer><div class="wrap">
+<span>© 2026 Creative Digital Story</span>
+<span><a href="pricing.html">Pricing</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:creativedigitalstory@gmail.com">creativedigitalstory@gmail.com</a></span>
+</div></footer>
+
+<script>
+{
+const plans=[["Starter","19","190","For one shop or blog getting started",["60 Pins a month","1 Pinterest account","Brand kit","Review and schedule"],""],
+["Growth","39","390","Most popular",["150 Pins a month","1 Pinterest account","Brand kit","Review and schedule"],"pop"],
+["Pro","79","790","For busy shops and small teams",["400 Pins a month","3 Pinterest accounts","3 brand kits","Review and schedule","Priority support"],""]];
+document.getElementById('plans').innerHTML=plans.map(([n,m,y,t,f,c])=>`<div class="plan ${c}"><div class="tag">${t}</div><h3>${n}</h3><div class="amt">$${m}<small> /month</small></div><div class="yr">or $${y} a year (2 months free)</div><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${c?'':' ghost'}" href="mailto:creativedigitalstory@gmail.com?subject=Creative%20Digital%20Stack%20${n}%20plan">Get early access</a></div>`).join('');
+const rows=[["Pins per month","60","150","400"],["Pinterest accounts","1","1","3"],["Brand kits","1","1","3"],["Pins per link","Up to 10","Up to 10","Up to 10"],["Support","Email","Email","Priority email"]];
+document.getElementById('rows').innerHTML=rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>

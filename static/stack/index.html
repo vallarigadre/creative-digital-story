@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative Digital Stack</title>
+<meta name="claude:search" content="Home page for Creative Digital Stack, a software tool that turns a product or blog link into on-brand Pinterest Pins ready to review and schedule. Shows a product mock-up, how it works, features, plans and FAQs. A SaaS landing page in warm terracotta and sage.">
+<meta name="description" content="Turn any product or blog link into on-brand Pins, ready to review and schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><i>S</i><span>Creative Digital Stack<small>By Creative Digital Story</small></span></a>
+<nav><a href="#how">How it works</a><a href="pricing.html">Pricing</a><a href="#faq">FAQ</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--sage);padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:34em}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 10px}
+.hero .note{font-size:14px;color:var(--mute)}
+.app{background:var(--card);border-radius:16px;box-shadow:0 18px 50px rgb(60 40 30/.16);padding:18px;border:1px solid var(--line)}
+.bar{display:flex;gap:8px;margin-bottom:14px}
+.bar div{flex:1;border:1.5px solid var(--line);border-radius:9px;padding:10px 12px;font-size:14px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar span{background:var(--terra);color:#fff;border-radius:9px;padding:10px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+.pins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pin{aspect-ratio:2/3;border-radius:10px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:8px}
+.pin b{background:rgb(255 253 249/.92);color:#2b211d;font:600 11.5px/1.2 Fraunces,serif;padding:6px 7px;border-radius:6px;width:100%}
+.pin em{position:absolute;top:7px;left:7px;font:600 10px Inter;font-style:normal;background:#fff;color:var(--sage-d);border-radius:20px;padding:2px 7px}
+.app .foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:13px;color:var(--mute);gap:10px;flex-wrap:wrap}
+.app .foot strong{color:var(--ink)}
+.sample{font-size:12px;color:var(--mute);margin-top:10px;text-align:right}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.pins{grid-template-columns:repeat(3,minmax(0,1fr))}.pin:nth-child(n+7){display:none}}
+</style>
+<section class="hero"><div class="wrap">
+<div>
+<h1>Turn any product or blog link into on-brand Pins</h1>
+<p class="lead">Paste a link. Creative Digital Stack writes the titles and descriptions, designs Pins in your brand's look, and lines them up for you to review and schedule.</p>
+<div class="ctas"><a class="btn" href="mailto:creativedigitalstory@gmail.com?subject=Creative%20Digital%20Stack%20early%20access">Get early access</a><a class="btn ghost" href="pricing.html">See pricing</a></div>
+<p class="note">Early access: email creativedigitalstory@gmail.com</p>
+</div>
+<div>
+<div class="app" aria-label="Product preview">
+<div class="bar"><div>https://yourshop.com/products/linen-throw</div><span>Create 10 Pins</span></div>
+<div class="pins" id="pins"></div>
+<div class="foot"><span><strong>10 Pins ready</strong> · Board: Cozy living room</span><span>Review, then schedule</span></div>
+</div>
+<p class="sample">Sample preview</p>
+</div>
+</div></section>
+
+<style>
+.how{padding:72px 0 20px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
+.step{border-top:3px solid var(--terra);padding-top:16px}
+.step span{font:600 14px Inter;color:var(--terra-d)}
+.step p{color:var(--mute);margin:0}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="how"><div class="wrap">
+<h2>From link to scheduled Pins in three steps</h2>
+<div class="steps">
+<div class="step"><span>Step one</span><h3>Paste a link</h3><p>Drop in a blog post or product page. The tool reads the page and picks out what matters.</p></div>
+<div class="step"><span>Step two</span><h3>Get a full Pin pack</h3><p>Hook titles, keyword-rich descriptions, tags and images in your brand's colours, fonts and photo style.</p></div>
+<div class="step"><span>Step three</span><h3>Review and schedule</h3><p>Edit anything, swap an image, approve the Pins you want. They post to your chosen boards on a steady schedule.</p></div>
+</div>
+</div></section>
+
+<style>
+.feat{padding:60px 0}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.f p{color:var(--mute);margin:0}
+.who{background:var(--blush);padding:56px 0}
+.who ul{columns:2;padding-left:20px;font-size:17px;margin:16px 0 0}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}.who ul{columns:1}}
+</style>
+<section class="feat"><div class="wrap">
+<h2>Built for Pins that look like your brand</h2>
+<div class="fgrid">
+<div class="f"><h3>Your brand kit, every time</h3><p>Set your colours, fonts, logo and photo style once. Every Pin follows it.</p></div>
+<div class="f"><h3>Words that get clicks</h3><p>Hook titles and descriptions written for Pinterest search, with tags to match.</p></div>
+<div class="f"><h3>You approve every Pin</h3><p>Nothing posts until you review it. Edit text, regenerate an image or skip a Pin.</p></div>
+<div class="f"><h3>A steady posting calendar</h3><p>Approved Pins are spread across the days and boards you choose, so your account stays active.</p></div>
+</div>
+</div></section>
+
+<section class="who"><div class="wrap">
+<h2>Made for small businesses</h2>
+<ul><li>Etsy and Shopify shop owners</li><li>Bloggers and content creators</li><li>Boutiques and product brands</li><li>Service businesses with a blog</li></ul>
+</div></section>
+
+<style>
+.price{padding:64px 0}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.plan{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--card)}
+.plan.pop{border:2px solid var(--terra)}
+.plan .amt{font:600 40px Fraunces,serif}.plan .amt small{font:400 15px Inter;color:var(--mute)}
+.plan ul{padding-left:18px;color:var(--mute);margin:12px 0 0}
+@media(max-width:820px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="price"><div class="wrap">
+<h2>Simple monthly plans</h2>
+<p style="color:var(--mute)">Start with 10 free Pins. Cancel anytime.</p>
+<div class="plans" id="plans"></div>
+<p style="margin-top:18px"><a href="pricing.html">Compare plans in full</a></p>
+</div></section>
+
+<style>
+.faq{padding:30px 0 10px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;cursor:pointer;font-size:17px}
+.faq details p{color:var(--mute);margin:10px 0 0}
+</style>
+<section class="faq" id="faq"><div class="wrap" style="max-width:820px">
+<h2>Questions</h2>
+<details><summary>Does it post without asking me?</summary><p>No. You review and approve every Pin before it is scheduled.</p></details>
+<details><summary>Do I need design skills?</summary><p>No. Set up your brand kit once and the tool designs each Pin to match it.</p></details>
+<details><summary>Which links work?</summary><p>Public blog posts and product pages, including Shopify, Etsy and WordPress sites.</p></details>
+<details><summary>How do I connect my Pinterest account?</summary><p>You sign in with Pinterest and choose the boards the tool may post to. You can disconnect at any time from your settings or from Pinterest.</p></details>
+<details><summary>Can I cancel anytime?</summary><p>Yes. Your plan runs to the end of the month you paid for. See our <a href="refund.html">refund policy</a>.</p></details>
+<p style="font-size:13px;color:var(--mute);margin-top:22px">Creative Digital Stack is not affiliated with or endorsed by Pinterest.</p>
+</div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Creative Digital Story</span>
+<span><a href="pricing.html">Pricing</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:creativedigitalstory@gmail.com">creativedigitalstory@gmail.com</a></span>
+</div></footer>
+
+<script>
+{
+const pins=[["Cozy linen throw ideas for fall","#c9a48a,#8a5a44","New"],["5 ways to style a reading nook","#b9c7b0,#5d7458",""],["The softest throw under $60","#e7c3b8,#b46b58",""],["Warm neutrals for small spaces","#d8cbb8,#9a8466",""],["Layer textures like a stylist","#a9b9a0,#4f6b4c",""],["Gift guide: cozy home finds","#e9b8a6,#c0603f","New"],["Linen vs cotton: which to pick","#cfc2b0,#7d6a55",""],["Make your sofa look expensive","#c6d1bd,#6a8364",""]];
+const el=document.getElementById('pins');
+el.innerHTML=pins.map(([t,c,n])=>`<div class="pin" style="background:linear-gradient(160deg,${c})">${n?`<em>${n}</em>`:''}<b>${t}</b></div>`).join('');
+const plans=[["Starter","19","60 Pins a month","1 Pinterest account",""],["Growth","39","150 Pins a month","1 Pinterest account","pop"],["Pro","79","400 Pins a month","3 Pinterest accounts",""]];
+document.getElementById('plans').innerHTML=plans.map(([n,p,a,b,c])=>`<div class="plan ${c}"><h3>${n}</h3><div class="amt">$${p}<small> /month</small></div><ul><li>${a}</li><li>${b}</li><li>Brand kit and review screen</li></ul></div>`).join('');
+}
+</script>
+</body>
+</html>

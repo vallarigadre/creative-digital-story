@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;
+--bg:light-dark(#fffdf9,#1a1513);--ink:light-dark(#2b211d,#f4ece6);--mute:light-dark(#6e625b,#b9aca4);
+--line:light-dark(#ece3da,#3a302b);--card:light-dark(#ffffff,#241d1a);
+--terra:#c0603f;--terra-d:light-dark(#9e4a2e,#e08a6a);--sage:light-dark(#e3ebdf,#26302a);--sage-d:light-dark(#4f6b4c,#a9c2a4);--blush:light-dark(#f8e1db,#3a2522)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.4vw,54px)}h2{font-size:clamp(26px,3.6vw,38px)}h3{font-size:20px;line-height:1.25}
+a{color:var(--terra-d)}p{margin:0 0 1em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;background:var(--terra);color:#fff;font-weight:600;text-decoration:none;border:0}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sage-d);outline-offset:2px}
+header.top{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--terra);display:grid;place-items:center;color:#fff;font-style:normal;font-family:Fraunces,serif;font-size:15px}
+.logo small{display:block;font-weight:400;font-size:12px;color:var(--mute);line-height:1}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;margin-left:16px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-size:14px;margin-top:70px}
+footer .wrap{display:flex;gap:16px 24px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--mute);margin-right:16px}
+.legal{max-width:760px;margin:0 auto;padding:48px 20px 0}
+.legal h2{font-size:24px;margin-top:1.6em}.legal li{margin-bottom:.4em}
+.legal .meta{color:var(--mute);font-size:14px}
+@media(max-width:620px){nav a{margin:0 14px 0 0}header.top .wrap{padding-block:10px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

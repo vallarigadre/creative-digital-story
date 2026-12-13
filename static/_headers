@@ -7,3 +7,6 @@
 
 /work-with-me/*
   X-Robots-Tag: noindex, nofollow
+
+/stack/icon.png
+  Access-Control-Allow-Origin: *
